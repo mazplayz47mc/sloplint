@@ -6,17 +6,28 @@ Install the kit into ONE official harness directory. See `HARNESS.md` for the li
 - Node.js 18 or later for `scripts/detect.mjs`.
 - The `skills/` folder from this repository.
 
-## Choose one directory
+## Install with the skills CLI (recommended)
+```sh
+npx skills add mazplayz47mc/sloplint -a opencode
+```
+The skills CLI writes all six skills into `.agents/skills/`. OpenCode, Codex and
+most harnesses read that folder. Use another `-a <agent>` value for a different
+harness, for example `-a claude-code` writes to `.claude/skills/`.
+
+The skills CLI treats `.opencode/skills/` as a legacy OpenCode path. Use it only
+for a manual copy, not together with the CLI install.
+
+## Choose one directory (manual copy)
 Replace `<dir>` with one of:
 - `.claude/skills` (Claude Code)
-- `.opencode/skills` (OpenCode)
-- `.agents/skills` (Codex)
+- `.agents/skills` (OpenCode, Codex — what the skills CLI uses)
+- `.opencode/skills` (OpenCode legacy path)
 - `.cursor/skills` (Cursor)
 
 ## Copy the kit
 Run from the repository root:
 ```sh
-DIR=.opencode/skills          # or .claude/skills etc — ONE only
+DIR=.agents/skills          # or .claude/skills etc — ONE only
 cp -r skills/sloplint "$DIR/"
 cp -r skills/sloplint-designer skills/sloplint-coder skills/sloplint-reviewer skills/sloplint-fast skills/sloplint-explorer "$DIR/"
 ```
@@ -29,7 +40,7 @@ node "$DIR/sloplint/scripts/detect.mjs" tests/fixtures/slop.html    # exit 1
 
 ## Upgrade
 1. Delete the old `sloplint*` folders in `<dir>`.
-2. Repeat the copy steps.
+2. Repeat the copy steps, or run the skills CLI command again.
 3. Re-run the two fixture checks above.
 
 ## Do not

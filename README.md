@@ -19,6 +19,7 @@ skills/
   sloplint-*/     five role skills (designer, coder, reviewer, fast, explorer)
 domains/          _manifest.json + TEMPLATE
 registry/         conflicts.json + README
+research/         OVERLAP.md (verified external overlap research)
 docs/             HARNESS, INSTALL, WHY, ANTISCOPE
 tests/            fixtures: slop and clean (HTML, TS)
 README.md
@@ -62,7 +63,22 @@ A motivated pattern gets a waiver: add `sloplint-ignore` (or `sloplint-ignore ru
 on the line or the line above.
 
 ## Install
-See `docs/INSTALL.md`. Use ONE harness directory (`docs/HARNESS.md`).
+```sh
+npx skills add mazplayz47mc/sloplint
+```
+The skills CLI installs all six skills into `.agents/skills/`; OpenCode and Codex read
+that folder. For a manual copy into one harness directory, see `docs/INSTALL.md`. Use ONE
+harness directory (`docs/HARNESS.md`).
+
+## Works with
+- **Do not install alongside** (same layer, pick ONE): hallmark, impeccable, heydamir/unslop,
+  the miqdadbadjuber and muris11 anti-slop kits, frontend-slop-guard, unslop-ui, and the other
+  direction, filter, copy and code slop kits. Full list and reasons: `CONFLICTS.md`.
+- **Safe alongside** (different job): `addyosmani/agent-skills`, `mattpocock/skills`,
+  `vercel-labs/skills`, `heygen-com/hyperframes`, `abdiraimov-otabek/dashboard-design-skill`,
+  `Davmunrey/anti-slop-index`.
+- Research evidence for every row: `research/OVERLAP.md`. Machine-readable registry:
+  `registry/conflicts.json`.
 
 ## Docs
 - `docs/WHY.md`: six findings and the re-read tax equation.

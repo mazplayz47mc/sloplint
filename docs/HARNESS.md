@@ -8,12 +8,16 @@ machine or project. Two copies cause duplicate skills and extra context reads.
 | Harness | Skills directory | Status |
 |---------|------------------|--------|
 | Claude Code | `.claude/skills/` | Official |
-| OpenCode | `.opencode/skills/` | Official |
+| OpenCode | `.agents/skills/` | Official (skills CLI); `.opencode/skills/` is legacy |
 | Codex | `.agents/skills/` | Official |
 | Cursor | `.cursor/skills/` | Official |
 
+`npx skills add mazplayz47mc/sloplint -a opencode` writes to `.agents/skills/`.
+This is the path the skills CLI uses for OpenCode, Codex and most harnesses.
+`.opencode/skills/` is the old OpenCode path; use it only for a manual copy.
+
 Use the project-level directory shown above, or the user-level equivalent
-(`~/.claude/skills/`, `~/.opencode/skills/`, `~/.agents/skills/`, `~/.cursor/skills/`).
+(`~/.claude/skills/`, `~/.agents/skills/`, `~/.cursor/skills/`).
 Pick one. Do not install to both a project and a user directory for the same harness.
 
 ## Documented only

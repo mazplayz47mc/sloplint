@@ -1,18 +1,60 @@
 # Conflicts
 
-Two kinds of conflicts are tracked: rule polarity conflicts from research, and external
-skills that duplicate the same layer as sloplint. Machine-readable registry:
-`registry/conflicts.json`.
+Two kinds of conflicts are tracked: external skills that duplicate the same
+layer as sloplint, and rule polarity conflicts inside the kit. Machine-readable
+registry: `registry/conflicts.json`. Research evidence for every row:
+`research/OVERLAP.md`.
 
-## External registry
-- **duplicate layer**: `hallmark` (`Nutlope/hallmark`), `impeccable` (`pbakaus/impeccable`),
-  `miqdadbadjuber` (`miqdadbadjuber/anti-slop`). Do not load both sloplint and these by
-  default. Their rules are merged or covered here.
-- **different layer (compatible)**: `addyosmani/agent-skills`. It complements sloplint and
-  may load beside it.
-- **internal registry conflicts**: none in v0.1.
+## Do not install alongside sloplint
 
-## Rule polarity conflicts from research (14)
+Same layer, same job. Loading both repeats rules and adds re-read cost. Pick ONE
+entry per layer.
+
+| name | repo | why | pick-one |
+|------|------|-----|----------|
+| hallmark | `Nutlope/hallmark` | Duplicate direction layer: design direction for new pages with an AI-default floor. | Keep sloplint, or use hallmark alone. |
+| impeccable | `pbakaus/impeccable` | Duplicate direction layer: design direction, critique and a 63-rule slop detector. | Keep sloplint, or use impeccable alone. |
+| unslop | `heydamir/unslop` | Duplicate direction layer: unslops UI and sets a product visual direction. | Keep sloplint, or use unslop alone. |
+| unslop-ui | `bintangazhar/unslop-ui` | Duplicate direction layer: UI design, build and review rules for the same AI tells. | Keep sloplint, or use unslop-ui alone. |
+| unslop-design | `marcosnovo/unslop-design` | Duplicate direction layer: UI review, design system and 72 slop fixes with a score. | Keep sloplint, or use unslop-design alone. |
+| no-slop-ui | `LeoStehlik/no-slop-ui` | Duplicate direction layer: frontend design and review rules for operational UI. | Keep sloplint, or use no-slop-ui alone. |
+| anti-slop | `miqdadbadjuber/anti-slop` | Duplicate filter layer: UI, copy and code rules already merged into sloplint. | Load sloplint instead. |
+| anti-ai-slop | `muris11/anti-ai-slop` | Duplicate filter layer: same core anti-slop filter family as miqdadbadjuber. | Load sloplint instead. |
+| frontend-slop-guard | `airtaxi/frontend-slop-guard` | Duplicate filter layer: mandatory UI-quality rules for the same ten AI tells. | Keep sloplint, or use the guard alone. |
+| ai-design-tells | `hankimis/ai-design-tells` | Duplicate filter layer: measurable AI design tell taxonomy and detector. | Keep sloplint, or use the tells alone. |
+| agentic-awesome-skills | `sickn33/agentic-awesome-skills` | Duplicate filter layer: bundles anti-slop-design, unslop-ui and anti-ui-slop. | Keep sloplint, or use that bundle alone. |
+| antislop-combination | `GlitchWorlds/antislop-combination` | Duplicate filter layer: merged copy of miqdadbadjuber, unslopping-ui-ux, no-slop-ui and impeccable. | Keep sloplint, or use the combination alone. |
+| unslopping-ui-ux | `rey-molina/unslopping-ui-ux` | Duplicate filter layer: delete-first 66-rule UI cleanup playbook with a scanner. | Keep sloplint, or use it alone. |
+| unslop-skill | `0design/unslop-skill` | Duplicate filter layer: read-only slop audit with a deterministic detector. | Keep the sloplint detector, or use unslop alone. |
+| deslop | `bojanstef/deslop` | Duplicate filter layer: UI slop rules with a rendered-page scanner. | Keep sloplint, or use deslop alone. |
+| unslop-ui | `felipebasurto/unslop-ui` | Duplicate filter layer: numbered UI copy, decoration and layout bans. | Keep sloplint, or use this unslop-ui alone. |
+| stop-slop | `hardikpandya/stop-slop` | Duplicate copy layer: removes AI writing patterns from prose. | Keep sloplint copy rules, or use stop-slop alone. |
+| anti-ai-slop | `llegomark/anti-ai-slop` | Duplicate copy layer: anti-AI writing rules for prose and docs. | Keep sloplint copy rules, or use it alone. |
+| de-slop | `isatimur/de-slop` | Duplicate copy layer: de-slops AI prose and scores it. | Keep sloplint copy rules, or use de-slop alone. |
+| anti-slop | `dmmulroy/anti-slop` | Duplicate code layer: Oxlint plugin rules for AI code patterns. | Keep sloplint code checks, or use the plugin alone. |
+| slopocop | `LBognanni/slopocop` | Duplicate code layer: standalone TypeScript/JSX slop linter. | Keep the sloplint detector, or use slopocop alone. |
+| agent-skills (code-slop, test-slop) | `AsyrafHussin/agent-skills` | Duplicate code layer: code-slop and test-slop rule sets for AI code. | Keep sloplint code rules, or use those two skills alone. |
+
+## Safe to install alongside
+
+Different layer or different job. No rule overlap with the sloplint floor bans
+or aspect references.
+
+| name | repo | why |
+|------|------|-----|
+| agent-skills | `addyosmani/agent-skills` | Process and review workflow skills; the one UI skill does not replace sloplint rules. |
+| anti-slop-index | `Davmunrey/anti-slop-index` | Hosted AI pull-request reviewer; runs on the review path, not a rule pack. |
+| skills (grill-me) | `mattpocock/skills` | Planning and interview process skills with no anti-slop rules. |
+| skills (find-skills) | `vercel-labs/skills` | Skill discovery tool on the meta layer. |
+| hyperframes | `heygen-com/hyperframes` | HTML-to-video production skills on a different domain. |
+| dashboard-design-skill | `abdiraimov-otabek/dashboard-design-skill` | Dashboard layout and data-display domain skill; complements copy and code rules. |
+
+Skipped in research and not in the registry: `anthropics/skills` and
+`carllosnc/anti-slop-design` (no license), `ForgePlan/marketplace` (no license),
+`Techknowmadlabs/cortex-research-suite` (archived), `openclaw/skills` (404).
+See `research/OVERLAP.md`.
+
+## Internal conflicts (14 polarity pairs from research)
 
 All 14 paired rules came from canonical-key or fuzzy opposite-polarity matching. Policy:
 keep both records, never silently merge, and resolve in this order: the task wins, then
@@ -37,4 +79,4 @@ the user's explicit design system, then the kit's strictest compatible reading.
 
 Opposite-polarity pairs detected: 14. Different-threshold pairs: 0.
 Merged rule ids for these concepts live in `rules.merged.jsonl`; raw ids come from
-`rules.jsonl`. No conflict was auto-merged.
+`rules.jsonl`. No conflict was auto-merged. Internal registry conflicts: none.

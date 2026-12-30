@@ -1,32 +1,170 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "internal": [],
   "external": [
     {
-      "name": "hallmark",
-      "repo": "Nutlope/hallmark",
-      "verdict": "duplicate layer",
-      "reason": "Design direction and anti-slop skill. It covers the same layer as sloplint. Do not load both by default."
+      "ours": "sloplint",
+      "theirs": ["Nutlope/hallmark"],
+      "reason": "duplicate direction layer — design direction for new pages with a hard AI-default floor; pick one design direction skill",
+      "layer": "direction"
     },
     {
-      "name": "impeccable",
-      "repo": "pbakaus/impeccable",
-      "verdict": "duplicate layer",
-      "reason": "Design critique and polish skill. It covers the same layer as sloplint. Do not load both by default."
+      "ours": "sloplint",
+      "theirs": ["pbakaus/impeccable"],
+      "reason": "duplicate direction layer — design direction, critique and a 63-rule slop detector; pick one design direction skill",
+      "layer": "direction"
     },
     {
-      "name": "miqdadbadjuber",
-      "repo": "miqdadbadjuber/anti-slop",
-      "verdict": "duplicate layer",
-      "reason": "Anti-slop skill family with a large overlapping rule set. Its rules are already merged into sloplint. Load sloplint instead."
+      "ours": "sloplint",
+      "theirs": ["heydamir/unslop"],
+      "reason": "duplicate direction layer — unslops UI and sets a product-specific visual direction; pick one direction skill",
+      "layer": "direction"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["bintangazhar/unslop-ui"],
+      "reason": "duplicate direction layer — UI design, build and review rules that name the same AI tells; pick one UI slop skill",
+      "layer": "direction"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["marcosnovo/unslop-design"],
+      "reason": "duplicate direction layer — UI review, design system and 72 slop fixes with a score; pick one UI slop skill",
+      "layer": "direction"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["LeoStehlik/no-slop-ui"],
+      "reason": "duplicate direction layer — frontend design and review rules for operational UI; pick one UI slop skill",
+      "layer": "direction"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["miqdadbadjuber/anti-slop"],
+      "reason": "duplicate filter layer — anti-slop rule set for UI, copy and code already merged into sloplint; pick one filter",
+      "layer": "filter"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["muris11/anti-ai-slop"],
+      "reason": "duplicate filter layer — the same core anti-slop filter family as miqdadbadjuber/anti-slop; pick one filter",
+      "layer": "filter"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["airtaxi/frontend-slop-guard"],
+      "reason": "duplicate filter layer — mandatory UI-quality rules that ban the same ten AI tells; pick one filter",
+      "layer": "filter"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["hankimis/ai-design-tells"],
+      "reason": "duplicate filter layer — measurable AI design tell taxonomy and detector; pick one filter",
+      "layer": "filter"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["sickn33/agentic-awesome-skills"],
+      "reason": "duplicate filter layer — bundle that vendors anti-slop-design, unslop-ui and anti-ui-slop; pick one filter",
+      "layer": "filter"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["GlitchWorlds/antislop-combination"],
+      "reason": "duplicate filter layer — merged copy of miqdadbadjuber, unslopping-ui-ux, no-slop-ui and impeccable; pick one filter",
+      "layer": "filter"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["rey-molina/unslopping-ui-ux"],
+      "reason": "duplicate filter layer — delete-first 66-rule UI cleanup playbook with a scanner; pick one UI slop rule set",
+      "layer": "filter"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["0design/unslop-skill"],
+      "reason": "duplicate filter layer — read-only slop audit with a deterministic detector and rule canon; pick one detector",
+      "layer": "filter"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["bojanstef/deslop"],
+      "reason": "duplicate filter layer — UI slop rules with a rendered-page scanner; pick one UI slop rule set",
+      "layer": "filter"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["felipebasurto/unslop-ui"],
+      "reason": "duplicate filter layer — numbered UI copy, decoration and layout bans; pick one UI slop rule set",
+      "layer": "filter"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["hardikpandya/stop-slop"],
+      "reason": "duplicate copy layer — removes AI writing patterns from prose; pick one copy de-slop skill",
+      "layer": "copy"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["llegomark/anti-ai-slop"],
+      "reason": "duplicate copy layer — anti-AI writing rules for prose and docs; pick one copy de-slop skill",
+      "layer": "copy"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["isatimur/de-slop"],
+      "reason": "duplicate copy layer — de-slops AI prose and scores it; pick one copy de-slop skill",
+      "layer": "copy"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["dmmulroy/anti-slop"],
+      "reason": "duplicate code layer — Oxlint plugin rules for AI code patterns; pick one code slop checker",
+      "layer": "code"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["LBognanni/slopocop"],
+      "reason": "duplicate code layer — standalone TypeScript/JSX slop linter; pick one code slop checker",
+      "layer": "code"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["AsyrafHussin/agent-skills"],
+      "reason": "duplicate code layer — code-slop and test-slop rule sets for AI code patterns; pick one code slop checker",
+      "layer": "code"
     }
   ],
   "compatible": [
     {
-      "name": "addyosmani/agent-skills",
-      "repo": "addyosmani/agent-skills",
-      "verdict": "different layer",
-      "reason": "Workflow and engineering skills. It complements sloplint and does not duplicate the floor bans or aspect references."
+      "ours": "sloplint",
+      "theirs": ["addyosmani/agent-skills"],
+      "reason": "process and review workflow skills; the one UI skill does not replace sloplint floor bans or references"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["Davmunrey/anti-slop-index"],
+      "reason": "hosted AI pull-request reviewer on the code review path, not a rule pack; safe to run beside sloplint"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["mattpocock/skills"],
+      "reason": "planning and interview process skills with no anti-slop rules; safe beside sloplint"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["vercel-labs/skills"],
+      "reason": "skill discovery tool (find-skills) on the meta layer; safe beside sloplint"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["heygen-com/hyperframes"],
+      "reason": "HTML-to-video production skills on a different domain; safe beside sloplint"
+    },
+    {
+      "ours": "sloplint",
+      "theirs": ["abdiraimov-otabek/dashboard-design-skill"],
+      "reason": "dashboard layout and data-display domain skill; complements sloplint copy and code rules"
     }
   ]
 }
