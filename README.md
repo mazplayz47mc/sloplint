@@ -14,27 +14,25 @@ diffs, and keeps the loaded context small.
 
 ## Layout
 ```
-kit/
-  skills/        sloplint router + 5 role skills
-  references/    design, copy, states, a11y, code, review, evidence, example
-  scripts/       detect.mjs
-  commands/      sloplint-check, sloplint-review
-  domains/       _manifest.json + TEMPLATE
-  registry/      conflicts.json + README
-  docs/          HARNESS, INSTALL, WHY, ANTISCOPE
-  tests/         fixtures: slop and clean (HTML, TS)
-  README.md
-  LICENSE
-  ATTRIBUTION.md
-  CONFLICTS.md
+skills/
+  sloplint/       router SKILL.md + references/ + scripts/ + commands/
+  sloplint-*/     five role skills (designer, coder, reviewer, fast, explorer)
+domains/          _manifest.json + TEMPLATE
+registry/         conflicts.json + README
+docs/             HARNESS, INSTALL, WHY, ANTISCOPE
+tests/            fixtures: slop and clean (HTML, TS)
+README.md
+LICENSE
+ATTRIBUTION.md
+CONFLICTS.md
 ```
 
 ## Quick start
 ```sh
-node kit/scripts/detect.mjs kit/tests/fixtures/clean.html   # exit 0
-node kit/scripts/detect.mjs kit/tests/fixtures/slop.html    # exit 1
-node kit/scripts/detect.mjs <path> --json
-node kit/scripts/detect.mjs --diff <ref>
+node skills/sloplint/scripts/detect.mjs tests/fixtures/clean.html   # exit 0
+node skills/sloplint/scripts/detect.mjs tests/fixtures/slop.html    # exit 1
+node skills/sloplint/scripts/detect.mjs <path> --json
+node skills/sloplint/scripts/detect.mjs --diff <ref>
 ```
 
 Finding format: `file:line rule-id message`. Exit 1 on findings, 0 when clean, 2 on a

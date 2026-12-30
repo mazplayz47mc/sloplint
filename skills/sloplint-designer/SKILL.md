@@ -6,7 +6,7 @@ metadata:
 ---
 # sloplint designer
 
-Kit root: the sibling `sloplint/` skill folder (`../sloplint/`) or `kit/` in the source repo.
+Kit root: the sibling `sloplint/` skill folder (`../sloplint/`) or `skills/sloplint/` in the source repo.
 
 ## Read, in this order
 1. `references/design.md` for tokens, type, color, layout, components.

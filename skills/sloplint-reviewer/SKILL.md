@@ -6,7 +6,7 @@ metadata:
 ---
 # sloplint reviewer
 
-Kit root: the sibling `sloplint/` skill folder (`../sloplint/`) or `kit/` in the source repo.
+Kit root: the sibling `sloplint/` skill folder (`../sloplint/`) or `skills/sloplint/` in the source repo.
 
 ## Read, in this order
 1. `references/review.md` for the reviewer-first checklist and scope contract.

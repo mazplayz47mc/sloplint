@@ -4,7 +4,7 @@ Install the kit into ONE official harness directory. See `HARNESS.md` for the li
 
 ## Requirements
 - Node.js 18 or later for `scripts/detect.mjs`.
-- The `kit/` folder from this repository.
+- The `skills/` folder from this repository.
 
 ## Choose one directory
 Replace `<dir>` with one of:
@@ -16,25 +16,15 @@ Replace `<dir>` with one of:
 ## Copy the kit
 Run from the repository root:
 ```sh
-DIR=.claude/skills
-
-mkdir -p "$DIR/sloplint"
-cp kit/skills/sloplint/SKILL.md "$DIR/sloplint/SKILL.md"
-cp -r kit/references kit/scripts kit/commands "$DIR/sloplint/"
-cp -r kit/skills/sloplint-designer "$DIR/"
-cp -r kit/skills/sloplint-coder "$DIR/"
-cp -r kit/skills/sloplint-reviewer "$DIR/"
-cp -r kit/skills/sloplint-fast "$DIR/"
-cp -r kit/skills/sloplint-explorer "$DIR/"
+DIR=.opencode/skills          # or .claude/skills etc — ONE only
+cp -r skills/sloplint "$DIR/"
+cp -r skills/sloplint-designer skills/sloplint-coder skills/sloplint-reviewer skills/sloplint-fast skills/sloplint-explorer "$DIR/"
 ```
 
 ## Verify the install
 ```sh
-ls "$DIR/sloplint/SKILL.md" "$DIR/sloplint/scripts/detect.mjs"
-node "$DIR/sloplint/scripts/detect.mjs" kit/tests/fixtures/clean.html
-# expect exit 0
-node "$DIR/sloplint/scripts/detect.mjs" kit/tests/fixtures/slop.html
-# expect exit 1
+node "$DIR/sloplint/scripts/detect.mjs" tests/fixtures/clean.html   # exit 0
+node "$DIR/sloplint/scripts/detect.mjs" tests/fixtures/slop.html    # exit 1
 ```
 
 ## Upgrade

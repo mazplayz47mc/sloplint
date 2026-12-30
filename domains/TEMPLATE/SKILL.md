@@ -6,7 +6,7 @@ metadata:
 ---
 # sloplint domain: <domain>
 
-Kit root: the sibling `sloplint/` skill folder (`../sloplint/`) or `kit/` in the source repo.
+Kit root: the sibling `sloplint/` skill folder (`../sloplint/`) or `skills/sloplint/` in the source repo.
 
 ## When to load this domain
 - Load this domain when the task touches <surface or problem area>.

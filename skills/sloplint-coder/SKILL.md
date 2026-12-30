@@ -6,7 +6,7 @@ metadata:
 ---
 # sloplint coder
 
-Kit root: the sibling `sloplint/` skill folder (`../sloplint/`) or `kit/` in the source repo.
+Kit root: the sibling `sloplint/` skill folder (`../sloplint/`) or `skills/sloplint/` in the source repo.
 
 ## Read, in this order
 1. `references/code.md` for the smallest diff, types, validation, perf, security, tests.
