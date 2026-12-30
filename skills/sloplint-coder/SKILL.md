@@ -1,6 +1,6 @@
 ---
 name: sloplint-coder
-description: Code discipline for implementation work: smallest diff, types, validation, perf, security, tests, and proof. Use when writing or changing code.
+description: "Code discipline for implementation work: smallest diff, types, validation, perf, security, tests, and proof. Use when writing or changing code."
 metadata:
   for_roles: [coder, build]
 ---
