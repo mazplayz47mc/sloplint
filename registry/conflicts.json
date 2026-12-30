@@ -1,0 +1,32 @@
+{
+  "version": "0.1.0",
+  "internal": [],
+  "external": [
+    {
+      "name": "hallmark",
+      "repo": "Nutlope/hallmark",
+      "verdict": "duplicate layer",
+      "reason": "Design direction and anti-slop skill. It covers the same layer as sloplint. Do not load both by default."
+    },
+    {
+      "name": "impeccable",
+      "repo": "pbakaus/impeccable",
+      "verdict": "duplicate layer",
+      "reason": "Design critique and polish skill. It covers the same layer as sloplint. Do not load both by default."
+    },
+    {
+      "name": "miqdadbadjuber",
+      "repo": "miqdadbadjuber/anti-slop",
+      "verdict": "duplicate layer",
+      "reason": "Anti-slop skill family with a large overlapping rule set. Its rules are already merged into sloplint. Load sloplint instead."
+    }
+  ],
+  "compatible": [
+    {
+      "name": "addyosmani/agent-skills",
+      "repo": "addyosmani/agent-skills",
+      "verdict": "different layer",
+      "reason": "Workflow and engineering skills. It complements sloplint and does not duplicate the floor bans or aspect references."
+    }
+  ]
+}
