@@ -14,14 +14,17 @@ The skills CLI writes all six skills into `.agents/skills/`. OpenCode, Codex and
 most harnesses read that folder. Use another `-a <agent>` value for a different
 harness, for example `-a claude-code` writes to `.claude/skills/`.
 
-The skills CLI treats `.opencode/skills/` as a legacy OpenCode path. Use it only
-for a manual copy, not together with the CLI install.
+`.opencode/skills/` is OpenCode's native path; `.agents/skills/` is the shared
+compatibility path that the skills CLI writes to. Do not use both at once.
+
+Known OpenCode issue: global `~/.agents/skills` skills may need an OpenCode reload to
+appear; project-level is unaffected.
 
 ## Choose one directory (manual copy)
 Replace `<dir>` with one of:
 - `.claude/skills` (Claude Code)
-- `.agents/skills` (OpenCode, Codex — what the skills CLI uses)
-- `.opencode/skills` (OpenCode legacy path)
+- `.agents/skills` (OpenCode shared path and Codex — what the skills CLI uses)
+- `.opencode/skills` (OpenCode native path)
 - `.cursor/skills` (Cursor)
 
 ## Copy the kit

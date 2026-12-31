@@ -70,15 +70,18 @@ The skills CLI installs all six skills into `.agents/skills/`; OpenCode and Code
 that folder. For a manual copy into one harness directory, see `docs/INSTALL.md`. Use ONE
 harness directory (`docs/HARNESS.md`).
 
-## Works with
-- **Do not install alongside** (same layer, pick ONE): hallmark, impeccable, heydamir/unslop,
+## Do not install alongside
+- Same layer, pick ONE: hallmark, impeccable, heydamir/unslop,
   the miqdadbadjuber and muris11 anti-slop kits, frontend-slop-guard, unslop-ui, and the other
   direction, filter, copy and code slop kits. Full list and reasons: `CONFLICTS.md`.
-- **Safe alongside** (different job): `addyosmani/agent-skills`, `mattpocock/skills`,
+
+## Safe to install alongside
+- Different job: `addyosmani/agent-skills`, `mattpocock/skills`,
   `vercel-labs/skills`, `heygen-com/hyperframes`, `abdiraimov-otabek/dashboard-design-skill`,
   `Davmunrey/anti-slop-index`.
-- Research evidence for every row: `research/OVERLAP.md`. Machine-readable registry:
-  `registry/conflicts.json`.
+
+Research evidence for every row: `research/OVERLAP.md`. Machine-readable registry:
+`registry/conflicts.json`.
 
 ## Docs
 - `docs/WHY.md`: six findings and the re-read tax equation.
